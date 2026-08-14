@@ -203,7 +203,7 @@ API Key 填写你上游供应商的密钥，或留空（若已在 Worker 中配�
 ## wrangler.toml 示例
 
 ```toml
-name = "chat-to-responses-proxy-改"
+name = "chat-to-responses-proxy-2"
 main = "worker.js"
 compatibility_date = "2024-11-01"
 
@@ -217,7 +217,7 @@ UPSTREAM_FORMAT = "auto"
 
 ## 致谢
 
-协议转换逻辑参考了 `any-api` 和原项目 `chat-to-responses-proxy`。
+原项目 `chat-to-responses-proxy`。
 
 ## License
 
