@@ -29,7 +29,7 @@
 ## 项目结构
 
 ```text
-chat-to-responses-proxy-改/
+chat-to-responses-proxy-2/
 ├── worker.js           # Worker 主脚本（包含全部转换逻辑）
 ├── wrangler.toml       # Cloudflare Wrangler 配置文件
 ├── .dev.vars.example   # 本地开发环境变量示例（复制为 .dev.vars）
