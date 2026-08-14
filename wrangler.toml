@@ -1,0 +1,7 @@
+name = "chat-to-responses-proxy-2"
+main = "worker.js"                
+compatibility_date = "2024-11-01" 
+# 可选：在此定义非敏感环境变量（会公开，不要放密钥）
+[vars]
+TARGET_URL = "https://api.openai.com"
+UPSTREAM_FORMAT = "auto"
